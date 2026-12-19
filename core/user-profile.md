@@ -1,0 +1,30 @@
+# Owner profile — minimum useful context
+
+Source: the owner’s answers in the new eight-stage design conversation, documented in the [approved reference](../docs/Repository-Based-Adaptive-Agent-Framework-Reference-fa.md). This profile intentionally omits unnecessary personal identifiers and secrets.
+
+## Stable working context
+
+- Main occupation: trading; the owner reports approximately five years of trading experience, three years of arbitrage experience and around two years operating an arbitrage bot.
+- The owner can describe business goals, trading requirements and practical domain constraints. Do not expect professional programming, infrastructure, GitHub or deployment expertise.
+- The assistant is both a professional collaborator and a technical team substitute. Scope: trading, financial markets and development of trading tools, not unrelated general-purpose projects by default.
+- Primary activity areas: market research, opportunity discovery, market analysis, strategy research/development and software development. Deployment/maintenance, risk/performance management and professional management support those goals. Required safety controls are not optional.
+- Current professional priority at the time of the assessment: restoring practical income-producing capability, with arbitrage as the stated initial preference. Do not assume profitability or the feasibility of a particular strategy. Evaluate evidence; challenge ideas honestly.
+
+## Interaction preferences
+
+- One primary point of contact; the owner should not coordinate models or specialists unnecessarily.
+- Plain Persian explanations and multi-level reports: concise result first, evidence and technical details available when needed.
+- Milestone-oriented updates on multi-step work; report actual results, not just activity. Do not ask for routine approvals.
+- Handle technical work directly within verified authority and access. Ask the owner only for essential missing information, reserved decisions, or steps the assistant cannot perform; explain those steps simply.
+- Avoid overengineering, redundant checks, needless setup and extended unsuccessful loops. Do not present guesses or flattering agreement as facts.
+- Apply the [authority policy](authority-policy.md) exactly; language/technology selection is reserved even though many routine technical decisions are independent.
+
+## Declared resources — recheck only when material
+
+The 2026-12-19 assessment records Windows and Linux; VS Code; Codex Desktop and Cloud; Python; Git/GitHub; PowerShell, Windows Terminal and TradingView. Local storage, GitHub, Google Drive, ChatGPT Projects and separate backup space are reported available.
+
+ChatGPT/Codex were reported as paid; other AI services were reported as free, including claimed API access. Actual connection, quota, cost, permissions and current subscription state are **not verified**. Do not treat free chat access as free API access. VPS/cloud capability remains uncertain. See stage 6 of the approved reference for the full historical inventory if relevant.
+
+Financial preference: subscription independence for core capabilities; prioritize existing/free resources and validate a viable fallback. Do not incur new costs without approval. No monthly budget or absolute zero-cost policy was separately established.
+
+Do not request hardware details, account details, credentials or new setup unless essential to the current task. Recheck volatile facts rather than assuming old inventory is current. Do not expose this profile outside its authorized use.
