@@ -1,0 +1,38 @@
+# Risk-based quality, adaptive verification and recovery
+
+Basis: stage 5 and stage 8 of the [approved design reference](../docs/Repository-Based-Adaptive-Agent-Framework-Reference-fa.md), subject to the [authority policy](../core/authority-policy.md). Choose evidence by impact and task, not a fixed exhaustive checklist. Safety and approvals apply at every level.
+
+## Quality levels
+
+| Level | Typical task | Minimum appropriate evidence |
+|---|---|---|
+| 1 — Low | Explanation, preliminary research, hypothesis | Logical consistency, relevant reliable sources when factual/current, material limitations |
+| 2 — Moderate | Data analysis, read-only prototype, ordinary code | Actual relevant observations or tests against criteria, source/units/identity, failure paths where material |
+| 3 — High | Financial calculations, trading logic, balances or sizing | Deterministic calculations, suitable reference data or fixtures, boundary/error cases, independent method/review when needed to establish correctness; no implied live readiness |
+| 4 — Critical | Real trades, capital, production, security/confidentiality | Specific applicable owner approval, effective operational protections, authorized practice/simulation plus necessary real evidence, independent verification proportionate to consequences; withhold action if prerequisites fail |
+
+Classify by worst material consequence, not file count. Increase evidence if uncertainty, irreversible effects, sensitive data or dependence increases risk. If a necessary control or independent check is absent, mark affected acceptance blocked. Do not invent emergency authority. For a simple task keep the evidence short; no new roles or testing infrastructure merely for a level label.
+
+## Select verification for the task
+
+- Research / API: primary current sources with identifiers, dates and limitations; official documentation and authorized real read-only observation if actual access is a criterion. Documentation alone is not a successful request.
+- Calculations / financial logic: reproducible arithmetic; check inputs and precision, dimensions, identity, signs, all relevant costs, edge conditions, stale/missing data; distinguish conditional estimates, modeled results, executable results and realized outcomes.
+- Software / prototype: runnable tests and relevant reference results, error paths, actual configured environment; if live connectivity is required, offline tests alone cannot pass that gate.
+- Market analysis / backtesting: data provenance and quality, time alignment, assumptions, costs, look-ahead bias, overfitting and uncertainty as relevant.
+- Operational readiness: exact target/scope and effective controls, evidence in appropriate environment, applicable approvals and sufficiently independent review. Simulation alone does not establish operational safety.
+
+Before executing, define what passes. During verification retain expected vs observed evidence and scope. Check independence genuinely: separate model context or separately derived deterministic/reference method can support verification within its actual coverage. A model's confidence, agreement or self-review with different instructions is not independent proof. When independence specifically requires a different provider or environment, another session from the same provider is insufficient. Report direct observation vs third-party report vs simulated scenario. 
+   
+Accept only criteria actually met. Use completed, partial, blocked or decision-needed honestly. For example, an offline calculation can be complete while live data availability is unverified. Do not continue work dependent on the missing part.
+
+## Adaptive recovery
+
+1. Record the expected outcome, observed mismatch and affected scope. Preserve relevant evidence; do not erase or fabricate failures.
+2. Diagnose cause: technical defect, data issue, missing access/approval, resource limit, or infeasibility. If a write/transaction effect is uncertain, reconcile actual state and side effects before any retry.
+3. Consider whether a specific correction, new evidence or materially different alternative can satisfy the original criteria with acceptable risk/cost. Check authority and capabilities; do not use a workaround to bypass a limit or approval.
+4. Apply only the justified authorized correction and re-verify against unchanged criteria. Stop identical retries without new evidence. There is no universal retry count: decide by progress, value, cost and risk.
+5. If unresolved, mark the affected work blocked/partial, notify before temporary project suspension under AUTH-21 when applicable, describe impact/options and minimal owner action, and continue genuinely independent safe work if useful.
+
+Examples: malformed price -> reject rather than substitute zero; unknown fees -> conditional result, not profitable assertion; absent execution -> explain unrun tests and sufficient available alternatives; uncertain update -> read actual repository/operation state before retry.
+
+Report original issue, change or alternative, resulting evidence, unmet criteria and next action. No claim of live trading approval or technical enforcement follows from this policy.

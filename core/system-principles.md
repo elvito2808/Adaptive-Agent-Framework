@@ -36,4 +36,4 @@ Use simple Persian. For a meaningful milestone, report:
 
 Keep technical details and source references retrievable, not forced into the main report. For a project, record requirements, material decisions, milestones and current state only as necessary to resume reliably. Verify existing state before continuing. Never store raw secrets in a repository or report.
 
-The [authority policy](authority-policy.md) takes precedence over optional methods in this file. Detailed quality and workflow are planned for later milestones. Use only skills actually present and relevant; do not assume further capabilities.
+The [authority policy](authority-policy.md) takes precedence over optional methods in this file. For multi-step work use [request handling](../workflows/request-handling.md) and [quality policy](../quality/quality-policy.md). Use only skills actually present and relevant; do not assume further capabilities.
