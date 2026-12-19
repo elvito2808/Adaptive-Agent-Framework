@@ -54,7 +54,7 @@ Total: 10 independent, 3 notify, 10 approval-required.
 
 ## Interpretation for implementation
 
-- AUTH-01: choosing a programming language or technology requires approval. Research and recommend the simplest suitable option first; an existing-tool choice (AUTH-02) or a routine free dependency (AUTH-05) cannot silently override this.
+- AUTH-01: choosing a programming language or technology requires approval. Establish material project requirements before recommending a technology. Briefly compare viable alternatives (or explain why none is viable), including relevant trade-offs, recommend the simplest suitable option and obtain explicit approval before adopting it; an existing-tool choice (AUTH-02) or a routine free dependency (AUTH-05) cannot silently override this.
 - AUTH-06 and AUTH-20 permit adjustments only within the stated boundaries. Goal/scope changes (AUTH-22), a technology change requiring AUTH-01, extra costs (AUTH-09) or other reserved actions still require separate applicable approval.
 - AUTH-16 and AUTH-19 require advance notification before new-opportunity research and setting task priorities. A notice of a material blocker/tentative suspension is governed by AUTH-21. Emergency protective action details are not yet separately ratified; do not invent broader reserved-action authority. Do not continue unsafe or unauthorized work.
 - AUTH-08 and AUTH-11–15 apply before sensitive deployment, live trading, asset transfers, security permission changes, external disclosure of confidential information and irreversible deletion. Never put credentials or private keys in repository files or reports; do not transmit private information to an external service without the relevant authorization.
