@@ -6,7 +6,7 @@ Read this light index only when the request needs specialized guidance. On a mat
 |---|---|---|
 | exchange-api-research | Researching market data availability, venue APIs, order books, quotes or blockchain RPC interfaces | [SKILL.md](market-research/exchange-api-research/SKILL.md) |
 | arbitrage-feasibility | Evaluating a specified price gap or arbitrage candidate at comparable size, costs and liquidity | [SKILL.md](opportunity-discovery/arbitrage-feasibility/SKILL.md) |
-| market-data-prototype | Implementing a minimal read-only price or quote retrieval prototype in an approved project and technology | [SKILL.md](software-development/market-data-prototype/SKILL.md) |
+| market-data-prototype | Scoping or implementing a minimal read-only price or quote retrieval prototype in an approved project; clarify missing inputs and obtain technology approval before implementation | [SKILL.md](software-development/market-data-prototype/SKILL.md) |
 
 Use a second skill only if a separate need emerges. No match is not a blocker to ordinary core-governed work. Do not instantiate specialists just to load skills. No skill extends authority, capability or cost approvals.
 

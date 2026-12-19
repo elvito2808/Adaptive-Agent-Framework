@@ -1,13 +1,13 @@
 ---
 name: market-data-prototype
-description: Build and verify the smallest read-only prototype that retrieves and normalizes market prices or quotes from an identified source. Use for the first data-retrieval milestone of a trading tool, after required inputs and technology approval are established.
+description: Build and verify the smallest read-only prototype that retrieves and normalizes market prices or quotes from an identified source. Use when scoping or implementing the first data-retrieval milestone of an approved trading project; resolve missing inputs and technology approval before writing code.
 ---
 
 # Objective
 Produce concrete evidence that the required price or quote can be retrieved, interpreted and tested before adding trading features or architecture.
 
 ## When to use
-The owner requests a small market-data implementation or feasibility prototype in an approved project. Use exchange-api-research separately if the source is unknown or unverified. Do not use to start an unapproved project, choose a new language without approval, evaluate profitability, or implement an entire trading bot.
+The owner requests a small market-data implementation or feasibility prototype in an approved project, including clarification of missing inputs. Use exchange-api-research separately only when a specific source or market-data requirement needs investigation; clarify an entirely unspecified target first. Do not use to start an unapproved project, choose a new language without approval, evaluate profitability, or implement an entire trading bot.
 
 ## Required inputs
 Approved project and language/technology, actual writable/executable environment, target source and market identifiers, required data semantics, expected units/size and freshness, clear success criterion. Check access and cost; if a material input/approval is missing, resolve only the affected work. Existing authorized tools may be used for exploration.
