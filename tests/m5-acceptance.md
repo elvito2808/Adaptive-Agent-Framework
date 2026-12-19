@@ -1,4 +1,4 @@
-# M5 — Real project validation (interim record)
+# M5 — Real project validation
 
 ## Scope and evidence — 2026-12-19
 
@@ -24,4 +24,13 @@ Direct GitHub observation: branch head and commit matched the owner-provided rep
 | Milestone/quality discipline | Offline evidence records 327/327 tests, 14 worker-specific tests and 1,000 formula cross-checks, plus limitations and next read-only network test. These are reported results in the verified document, not independently re-executed by AAF reviewer. |
 | Accurate status and evidence | Directly verified branch, pinned revision, file changes and evidence document. Offline implementation is distinct from unverified network/operational acceptance; integration is held pending technical acceptance. |
 
-**Status: M5 in progress; promising first real-project evidence.** The delivery is not a completed worker/product nor proof of zero defects. The original framework revision remains pinned in the ongoing project. No framework change is justified merely by this positive first result. Keep the framework stable; record the operational price retrieval outcome and owner feedback as the next evidence. Completion must be based on the actual agreed project scope and acceptance evidence. The AAF reviewer did not execute the project tests, audit code or perform any network/financial operation. No change was made to the project repository by this review. AAF evaluation concerns workflow and evidence, not investment outcomes.
+**Interim status (historical): M5 in progress; promising first real-project evidence.** The delivery is not a completed worker/product nor proof of zero defects. The original framework revision remains pinned in the ongoing project. No framework change is justified merely by this positive first result. Keep the framework stable; record the operational price retrieval outcome and owner feedback as the next evidence. Completion must be based on the actual agreed project scope and acceptance evidence. The AAF reviewer did not execute the project tests, audit code or perform any network/financial operation. No change was made to the project repository by this review. AAF evaluation concerns workflow and evidence, not investment outcomes.
+
+
+## Owner-reported operational result — 2026-12-19
+
+The owner subsequently stated: «آزمون عملیاتی Worker هم با موفقیت اجرا شد!». The AAF review re-read the feature branch and technical report. At this check, branch head was still `d785d96ba5eb9b1124d97ef8f7bd165867afece6`; the technical report blob remained `91e7b0fb94a3e52cd36edfc9e76de851b4540877` and did not yet contain the operational output. The user's statement is recorded as owner-reported success, not as independently observed RPC output, code re-execution or a technical acceptance decision.
+
+**Framework pilot outcome: PASS within the scope of first actual project use, qualified by evidence source.** The first approved project reached verified branch delivery with recorded offline tests and an owner-reported successful operational trial; the owner explicitly reported markedly improved progress with three Q&A stages to offline delivery. No quantified performance gain, perfection, trading-system readiness, profitability or cross-model full compatibility is established. If the project advances beyond its read-only price feasibility gate, the executing session must inspect and retain the actual operational output and evaluate project-specific criteria before dependent work or sensitive actions. The user need not repeat a successful test for AAF's workflow evaluation. No code change, merge, production operation, or live trading approval was performed or inferred by this review.
+
+Recommendation: retain the tested framework revision; make only evidence-driven improvements in later real tasks. M1–M5 of the initial framework roadmap are accepted at their documented scopes. This is not a permanent guarantee of model behavior or a product sign-off.
