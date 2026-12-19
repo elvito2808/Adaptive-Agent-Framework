@@ -34,3 +34,12 @@ The owner subsequently stated: «آزمون عملیاتی Worker هم با مو
 **Framework pilot outcome: PASS within the scope of first actual project use, qualified by evidence source.** The first approved project reached verified branch delivery with recorded offline tests and an owner-reported successful operational trial; the owner explicitly reported markedly improved progress with three Q&A stages to offline delivery. No quantified performance gain, perfection, trading-system readiness, profitability or cross-model full compatibility is established. If the project advances beyond its read-only price feasibility gate, the executing session must inspect and retain the actual operational output and evaluate project-specific criteria before dependent work or sensitive actions. The user need not repeat a successful test for AAF's workflow evaluation. No code change, merge, production operation, or live trading approval was performed or inferred by this review.
 
 Recommendation: retain the tested framework revision; make only evidence-driven improvements in later real tasks. M1–M5 of the initial framework roadmap are accepted at their documented scopes. This is not a permanent guarantee of model behavior or a product sign-off.
+
+
+## Evidence-driven refinement — owner-assisted access
+
+After the first real project trial, the owner reported that the agent encountered inaccessible contract ABI/source information and correctly withheld dependent development, but the owner had to prompt it to specify the outstanding materials and links. After the owner supplied the requested information, the agent resumed and completed the previously blocked work.
+
+Owner's clarified requirement: on a material source-access error, the agent must proactively request exact missing information, verified links/retrieval instructions, format and purpose instead of merely reporting inability to finish. The owner has prohibited agent-run online tests by default; necessary read-only online checks should be delegated to the owner unless an explicit applicable exception is granted.
+
+Minimal corrective update: entry point, owner profile and quality policy now contain the owner-assisted access/offline-testing rule. No new skill, tool, runtime, permission or long-running access workaround. Existing project's pinned revision is unchanged; adopt the new revision deliberately when appropriate. This is an instruction revision motivated by observed owner feedback; no independent post-change behavior run or live data test is claimed.

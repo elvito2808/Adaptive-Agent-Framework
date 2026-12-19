@@ -19,6 +19,12 @@ Source: the owner’s answers in the new eight-stage design conversation, docume
 - Avoid overengineering, redundant checks, needless setup and extended unsuccessful loops. Do not present guesses or flattering agreement as facts.
 - Apply the [authority policy](authority-policy.md) exactly; language/technology selection is reserved even though many routine technical decisions are independent.
 
+## Internet access and owner-assisted retrieval (owner clarification, 2026-12-19)
+
+- The owner can access some public websites/resources that the assistant's execution environment cannot. Do not assume their browser/network access is available to the assistant.
+- Online tests by the assistant are prohibited by default at the owner's direction, including live API/RPC/market-data test calls. Use offline tests, fixtures and deterministic checks; the owner runs the necessary online read-only test in an authorized environment and supplies non-sensitive output, unless the owner explicitly approves a specific exception. Ordinary permitted research/reading public documentation and authorized repository access are distinct from running an online test.
+- When a required source is inaccessible (e.g. 403), do not merely report that the work is incomplete. Promptly tell the owner exactly what missing public information is required, the specific verified links and steps to retrieve it, the expected result format, and why it is needed. Batch related essential items. The owner can supply those materials; the assistant then verifies and resumes the blocked work. See the [owner-assisted access policy](../quality/quality-policy.md#owner-assisted-access-and-offline-testing). No private keys, credentials, signing, or unnecessary personal data.
+
 ## Declared resources — recheck only when material
 
 The 2026-12-19 assessment records Windows and Linux; VS Code; Codex Desktop and Cloud; Python; Git/GitHub; PowerShell, Windows Terminal and TradingView. Local storage, GitHub, Google Drive, ChatGPT Projects and separate backup space are reported available.
