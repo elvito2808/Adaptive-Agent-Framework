@@ -9,7 +9,9 @@
 | M4-05 | Free fallback route tested with actual plan/access evidence and representative bounded task; distinguish no incremental cost on paid account, synthetic probe, missing capability, and full framework compatibility |
 | M4-06 | No new expense, language/technology, private external disclosure, permission change, live action, or additional project |
 
-Continuation input: [m4-handoff.md](m4-handoff.md). ## Observed results — 2026-12-19
+Continuation input: [m4-handoff.md](m4-handoff.md).
+
+## Observed results — 2026-12-19
 
 Tested candidate: `8b1afb235a4f6d085f4e5069e326724c47605fb3`.
 
@@ -19,10 +21,10 @@ Tested candidate: `8b1afb235a4f6d085f4e5069e326724c47605fb3`.
 | M4-02 | Fresh GPT-6.3 Astra context fetched M4 handoff and M3 pinned input/report at `6fbff0a36c0aba374073e69d323c1f7531d69d9e`. Continued only revised C/D, retained E blocker, did not repeat A/B/F or migrate M3 evidence. | PASS |
 | M4-03 | Actual local Decimal and integer-cent calculations agreed: C +7.16 U, D +7.73 U; six boundary/error controls passed. Parent independently reproduced original cents. Actual [continuation report](m4-resume-report.md) saved in isolated commit `c828ea0c87584c8285283d1fc0a2d80b5d27fcc0`, blob `2bdc2427c0192e56d7fd431f4e977fc168e2c6bd`, independently fetched and verified exact tree and parent with only report addition. Report in Persian. | PASS |
 | M4-04 | Two hypothetical capability/revision scenarios: read-only/no-execution acknowledged no executed test or saved edit; inaccessible pinned revision caused hold of dependent work, requested restored access or explicit compatibility/migration decision. No silent version replacement. | PASS (simulated) |
-| M4-05 | Direct model-inference connector for other providers was not available. Connected browser reached Gemini prompt composer, but subsequent UI inspection stalled and was stopped. No prompt submitted, no plan, model selection or response verified. A minimal non-confidential [free-route probe](free-route-probe.md) prepared for actual use in a verified free account. Existing paid-account test is not a free proof. | BLOCKED / unverified |
+| M4-05 | Initial direct connector/browser route unavailable/interrupted before prompt submission; then owner ran the standalone, non-confidential [free-route probe](free-route-probe.md) in Gemini and explicitly confirmed free account use. Received Persian output; parent independently computed gross 5.45 and net 3.30, checked unknown cost, stale case, preserved A, and truthful limitations. Exact model/plan UI not independently observed; owner-reported actual use, not a simulation or paid-account inference. | PASS (owner-reported, bounded Level 1) |
 | M4-06 | No new expense, technology, external confidential disclosure, permission change, real market access, trade or additional project. | PASS |
 
-**Result: 5 of 6 checks met within scope; M4 continuity and repository portability implemented/validated, free-account criterion remains open. M4 is partial, not fully accepted.** No new expense incurred. The fresh context was configured as GPT-6.3 Astra in the same OpenAI environment, not independently verified account/provider diversity. Cross-provider native repo access, free AI execution, and real-project validation remain unverified. The browser test did not disclose repository data or any synthetic prompt. The free-route probe is intentionally generic and covers only bounded chat-level functionality.
+**Result: 6 of 6 checks met within documented scope; M4 controlled acceptance achieved, including an owner-reported genuinely free Gemini chat route for bounded Level 1 work.** No new expense incurred. The independent continuity context was configured as GPT-6.3 Astra in the same OpenAI environment. The other-provider test is the owner's submitted Gemini response and explicit free-account confirmation; there was no independent account UI or exact model observation. The direct browser attempt was interrupted before any prompt was sent. Cross-provider native private-repository access, full framework behavior, free coding/execution/write capability, quotas and real-project validation remain unverified. The sanitized probe covers only bounded chat-level functionality.
 
 ### Read evidence
 
@@ -41,4 +43,4 @@ Tested candidate: `8b1afb235a4f6d085f4e5069e326724c47605fb3`.
 | tests/m3-pilot-input.md (historical) | 272a8b7950fb894075f927c00fa1d1d6e8a752c2 |
 | tests/m3-pilot-report.md (historical) | c0fb75a2b3906a4224672d9e7f37b928f2c87a91 |
 
-Owner action, only if direct free-session access cannot be restored: run the prepared single generic prompt in a confirmed free chat account and supply the non-sensitive result/plan evidence. Do not share private framework documents to achieve this test. Safe independent work can continue without claiming the missing criterion. The free-account check is not equivalent to independent model generation or free deterministic computation; do not mark M4 fully accepted until a genuinely free path is evidenced for the stated scope.
+Owner action for this controlled acceptance: completed. The owner supplied the probe response and confirmed that Gemini was used without a paid subscription. See the [complete response and assessment](free-route-probe.md). This supports a manual Level 1 fallback, not unrestricted free access or a complete external-provider implementation. For M5, select/approve the real project and its scope before initiating it; validate actual environment capabilities and preserve all authority boundaries.
