@@ -29,3 +29,12 @@ Assess each capability separately: read, write, execution, network/source, deleg
 5. If free inference or required capability is unavailable, state the remaining gap and simplest next action. Do not buy, add credentials, expose the repository, or claim a guaranteed fallback. Existing research/planning and deterministic tools may reduce dependency but do not alone establish free AI access.
 
 For a new session, use the pinned version and state. For a transfer to an external provider, check privacy/authorization before sharing; use a minimal synthetic sample for a capability probe where possible. Record tested vs declared capability, not a permanent comparison of providers.
+
+## Strategic context compaction
+
+Adapted from [ECC strategic-compact](https://github.com/elvito2808/ECC/blob/794513ac4b188d2bca645a9e44e258c89c8ba92e/skills/strategic-compact/SKILL.md); [provenance and MIT notice](../skills/EXTERNAL-REFERENCES.md).
+
+- Manage context proactively at logical boundaries, e.g. after a research/plan deliverable is recorded, an accepted milestone, or before changing task/model; compact only when useful (especially under actual context pressure). Do not interrupt a coherent in-progress change for routine compaction or duplicate summaries.
+- Before a supported compact operation or session change, persist the minimum authorized resume record in the existing project record: goal, pinned framework and project revision, material decisions/approvals, exact next action, accepted evidence, relevant file references, unresolved gaps and partial changes. Verify the saved state; keep secrets out. If persistence is unavailable, provide the smallest useful handoff and disclose the limitation.
+- Use only the host's actually available context/usage indicators and native compaction features, if available. Do not estimate live remaining quota from message length, invoke unsupported slash commands, assume compaction saves subscription quota, install hooks, or claim a compact happened without evidence. If compaction is unavailable, use a fresh authorized session with the compact record when necessary.
+- Reload pinned rules and only relevant next-step information; do not reread unchanged material or rerun accepted tests solely because of a context reset. Recheck volatile facts and actual files as needed.
