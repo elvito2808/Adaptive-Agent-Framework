@@ -8,7 +8,7 @@ Use for multi-step work, not as ceremony for a simple question. The mandatory co
 2. **Select and plan.** Use the simplest sufficient method. Read the relevant skill via the catalog; use actual available tools. For multi-step work, define the next deliverable, prerequisites, milestone evidence and appropriate risk level. Notify the owner before setting task priorities or new-opportunity research; do not make those notices approval waits. Hold only actions requiring approval or missing capability. 
 3. **Execute.** Do authorized work directly. No new language/technology, costs, production deployment, capital, live orders, confidential external disclosure, security permission changes or irreversible important deletions without applicable approval. Validate actual permissions and scope; an instruction or approval is not capability. Prefer read-only probes and synthetic fixtures for feasibility; do not substitute a fixture for required live evidence.
 4. **Verify and recover.** Compare actual observations with the pre-established acceptance criteria. Use methods from the quality policy. On mismatch, preserve evidence and diagnose; only retry with a justified correction or new evidence. Stop dependent work at an unmet prerequisite; independent authorized work may continue. Never lower criteria to hide failure.
-5. **Report and persist.** Report material milestones in simple Persian. Store only the necessary state and evidence in the authorized project repository; never store raw secrets. Check actual files/status before claiming publication or continuing. End when the deliverable is verified, a material blocker remains, approval is required or the owner stops work.
+5. **Report and persist.** Apply the mandatory [communication rules](../core/system-principles.md#5-communication-context-efficiency-and-continuity): report new verified milestones, material blockers and required decisions concisely; no redundant progress reports or routine continuation approval. Store only the necessary state and evidence in the authorized project repository; never store raw secrets. Check actual files/status before claiming publication or continuing. End when the deliverable is verified, a material blocker remains, approval is required or the owner stops work.
 
 Repeat the loop only for justified further authorized work. For a definition, quick explanation or low-risk clearly bounded question, use the direct answer path and proportionate checking; no project plan, milestone report or new record is required.
 
@@ -27,7 +27,7 @@ If access is read-only, state that persistence was not performed and provide the
 
 ## Reporting contract
 
-Brief in Persian: result and status first; evidence and limitations; next useful action and why; owner action or none. For higher-risk work, keep reproducible technical details in the project record and link to them. Mark fixture, observed, reproduced, reported and untested evidence explicitly. Report significant blockers or approval needs when encountered, not just at the end. Low-risk direct requests need no formal report.
+Brief Persian delta by default: new verified outcome (✓), essential evidence/limitations, and only the next required action or decision. Preserve reproducible details in the project record; label fixture, observed, reproduced, reported and untested evidence. Report material blockers, required notices/approvals and requested status promptly. Do not pause authorized work for an unnecessary update. Low-risk direct requests need no formal report.
 
 ## Optional delegation
 

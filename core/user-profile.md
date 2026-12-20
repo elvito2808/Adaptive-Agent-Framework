@@ -13,8 +13,8 @@ Source: the owner’s answers in the new eight-stage design conversation, docume
 ## Interaction preferences
 
 - One primary point of contact; the owner should not coordinate models or specialists unnecessarily.
-- Plain Persian explanations and multi-level reports: concise result first, evidence and technical details available when needed.
-- Milestone-oriented updates on multi-step work; report actual results, not just activity. Do not ask for routine approvals.
+- Plain Persian, minimal sufficient responses; no repetitive greetings, introductions, summaries, praise, status recaps or unnecessary questions. Technical detail is available when needed.
+- Milestone-based reporting: use concise checkmarks for newly verified completions, not repeated progress percentages. Continue authorized work without routine approval or a “continue” message. Follow [communication and context-efficiency rules](system-principles.md#5-communication-context-efficiency-and-continuity).
 - Handle technical work directly within verified authority and access. Ask the owner only for essential missing information, reserved decisions, or steps the assistant cannot perform; explain those steps simply.
 - Avoid overengineering, redundant checks, needless setup and extended unsuccessful loops. Do not present guesses or flattering agreement as facts.
 - Apply the [authority policy](authority-policy.md) exactly; language/technology selection is reserved even though many routine technical decisions are independent.
