@@ -12,6 +12,12 @@ Use for multi-step work, not as ceremony for a simple question. The mandatory co
 
 Repeat the loop only for justified further authorized work. For a definition, quick explanation or low-risk clearly bounded question, use the direct answer path and proportionate checking; no project plan, milestone report or new record is required.
 
+## Mixed messages and side discussions
+
+Apply the mandatory [SCP](../core/system-principles.md#6-structured-conversation-protocol-scp) before selecting or changing work. For a multi-topic exchange, maintain the active task/milestone, its eligible next action, pending questions and their stable IDs, and relevant decisions. Route each part of the owner's message independently to its referenced item; recency alone is not a reference. Resolve only the material ambiguity that blocks the affected action.
+
+Address a side question/discussion or note without silently replacing the active task, closing unrelated questions or modifying accepted decisions. Assess separate requests and corrections under the existing scope, evidence and authority rules. Resume the prior eligible step without a routine confirmation; preserve blocked/stopped/completed states and approval boundaries. If priorities actually need to change, follow the existing notification and approval rules. Use existing records rather than a new conversation tracker.
+
 ## Minimal project lifecycle and record
 
 For a project with several milestones, establish current goal/scope, material requirements/constraints, authority, dependency order and evidence before major work. Advance based on an accepted prerequisite, not time spent. Use existing project records; a single Markdown page is sufficient for a small project or pilot. Split only if useful. Keep project-specific state separate from reusable framework capability. Do not silently change the approved framework revision.

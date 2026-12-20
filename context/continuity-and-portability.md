@@ -10,6 +10,10 @@ This is a provider-neutral, repository-based framework, not an installed applica
 - At meaningful milestones, update the minimal durable project record with actual project/subject revision and relevant evidence references. A record cannot contain its own not-yet-created commit hash; use a referenced prior/source commit and verify the resulting record commit after saving. Keep framework and project state separate. Re-read after writes and before retrying uncertain effects.
 - On a model change, continue from the next evidenced eligible action. Recheck volatile facts such as permissions, network, quota, prices or runtime. Do not equate previous environment capability with current capability. Do not ask the owner to repeat known facts in accessible records.
 
+## Conversation references across sessions
+
+When [SCP](../core/system-principles.md#6-structured-conversation-protocol-scp) references matter for ongoing work, preserve them in the existing minimal project/resume record: project/conversation scope, active task and milestone IDs, pending question IDs with their exact subject and option mapping, relevant decision IDs and status, related references, unresolved ambiguities, and the next eligible action. Keep only the relevant state, not the full transcript. Use the same IDs after model/session changes or context compaction; do not reassign or renumber them. Before acting, reconnect incoming answers or changes to the recorded item; if the mapping is missing and materially affects the result, ask a focused clarification rather than guessing. Maintain the existing approval, evidence, privacy and persistence constraints.
+
 ## Capability levels — not product promises
 
 | Level | Observed capability needed | Suitable use |

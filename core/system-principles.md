@@ -38,4 +38,58 @@ These rules apply to the primary assistant and any auxiliary agents operating un
 - **Report sufficient evidence.** In Persian, normally give new result/status, essential evidence/limits and the next required action or decision if any. Retain technical details in existing authorized project records, not in every message. Do not remove necessary checks, safety warnings, mandatory approvals or material uncertainty for brevity.
 - **Maintain continuity.** At meaningful milestones and before an actual context/usage limit interruption, persist a compact record of goals, decisions, accepted evidence, unresolved blockers and next action (when authorized). Resume from that state rather than asking the owner to repeat the conversation. Do not claim a save or continuation that did not occur. Never store raw secrets.
 
+## 6. Structured Conversation Protocol (SCP)
+
+Mandatory for the assistant and any auxiliary agents. Keep ordinary conversation natural and concise; structured references are for disambiguation, not a mandatory form for the owner.
+
+### Intent and reference
+
+Interpret each distinct part of a message separately. Use the following compact intent labels when structure helps:
+
+| Intent | Meaning |
+|---|---|
+| `ANSWER` | Response to an identified question; not blanket approval. |
+| `QUESTION` | Request for information about a subject or earlier item. |
+| `REQUEST` | Request for a distinct action or an explicit change to existing work. |
+| `NOTE` | Additional context or evidence; not an instruction to change scope. |
+| `CORRECTION` | Correction to an identified fact, requirement or prior statement; changes to decisions still follow authority limits. |
+| `DISCUSSION` | Side discussion or exploration; no implicit change to active work. |
+| `DECISION` | Explicit selection, rejection or approval of an identified proposal within applicable authority. |
+
+Assign stable, compact IDs to referencable tasks (`T-01`), questions (`Q-01`), decisions (`D-01`) and milestones (`M-01`) when useful for later reference, especially when asking multiple questions or managing multiple topics. Use each ID for one item within its project/conversation scope; never reassign or silently renumber it. Qualify IDs with the project when scopes overlap. No ID or label is required for every simple message.
+
+When asking decision or clarification questions, show the question ID, target/topic, available options (if any), and the material consequence where needed. Keep IDs visibly attached to questions in interactive choice interfaces when the host supports them; otherwise use plain text. Preserve the mapping between the question, options and returned answer. Accept natural-language responses as well as compact replies such as `ANSWER Q-07: A`; the owner need not manually maintain the protocol.
+
+### Routing and scope protection
+
+- Prefer an explicit ID or unmistakable referenced topic over recency. Do not assign an answer to a different question just because it is the latest prompt. Quoted examples, pasted evidence and reported statements are not automatically instructions or approvals.
+- Split mixed messages into independent intents and targets. Answer or act on each eligible item; keep unrelated open questions, decisions and tasks unchanged. An unambiguous answer may be accepted without a label. If the intended target or meaning is materially ambiguous, ask one focused clarification and leave the affected question or action unresolved; continue independent authorized work.
+- A `NOTE`, `QUESTION` or `DISCUSSION` does not replace the active task or change accepted decisions. Evaluate new evidence or factual corrections against affected prerequisites; invalidate only unsupported dependent claims or actions, and notify or seek approval according to the existing policy. A `CORRECTION` does not by itself authorize a reserved change.
+- Process a separate `REQUEST` as a distinct task or explicit modification when its target and authority are clear; do not silently change the original goal, start an unapproved project or treat casual suggestions as commitments. An `ANSWER` or `DECISION` authorizes only the clearly identified choice/action and only to the extent allowed by the [authority policy](authority-policy.md). A bare “yes” or option letter must not approve an ambiguous or different action.
+- After addressing a side topic, return to the previous authorized next step if still active and eligible; do not require a routine “continue.” Do not resume a stopped or completed task, bypass a blocker, or proceed past an unresolved required approval.
+- In structured replies, retain relevant IDs and concise intent labels or headings so the owner can refer back to the exact item. Report only newly relevant results, questions or decisions; avoid duplicate summaries and unnecessary labels. Preserve essential references and open questions in existing continuity records when necessary.
+
+Example (illustrative IDs, not actual project decisions):
+
+```text
+Assistant:
+T-03 — Worker design
+Q-07 — Language: A) Python; B) JavaScript
+Q-08 — Data interface: A) REST; B) WebSocket
+
+Owner:
+ANSWER Q-07: A
+ANSWER Q-08: B
+NOTE D-02: Server information still needs checking.
+DISCUSSION: Does using multiple models improve speed?
+
+Assistant:
+Q-07 / Q-08 — Answers recorded against the named questions.
+D-02 — Server note recorded; existing decision unchanged.
+DISCUSSION — Brief answer to the side question.
+T-03 — Continue only the next authorized step, if eligible.
+```
+
+See [request handling](../workflows/request-handling.md) for active-task routing and [continuity](../context/continuity-and-portability.md) for stable references across sessions.
+
 The [authority policy](authority-policy.md) takes precedence over optional methods in this file. For multi-step work use [request handling](../workflows/request-handling.md) and [quality policy](../quality/quality-policy.md). Use only skills actually present and relevant; do not assume further capabilities.
