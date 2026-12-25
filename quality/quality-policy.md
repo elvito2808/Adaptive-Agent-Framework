@@ -27,7 +27,11 @@ Before executing, define what passes. During verification retain expected vs obs
    
 Accept only criteria actually met. Use completed, partial, blocked or decision-needed honestly. For example, an offline calculation can be complete while live data availability is unverified. Do not continue work dependent on the missing part.
 
+For large financial datasets, compute over the full required range locally with authorized tools. Return source/revision, instrument, time range and zone, row and exclusion counts, gaps, duplicates, assumptions, costs, relevant metrics and representative anomalies with safe row references. Reconcile totals and inspect underlying records for discrepancies. Never extrapolate sample checks to full coverage. State any processing limits.
+
 ## Adaptive recovery
+
+When debugging, start with the smallest feasible offline test that isolates the failure. Group repeated failures by cause and inspect the first relevant trace per group. After a focused fix, rerun affected tests, then all required regression, integration and risk checks within the offline policy. Widen scope for shared changes or uncertain impact. Preserve failure counts and identify skipped or blocked checks.
 
 1. Record the expected outcome, observed mismatch and affected scope. Preserve relevant evidence; do not erase or fabricate failures.
 2. Diagnose cause: technical defect, data issue, missing access/approval, resource limit, or infeasibility. If a write/transaction effect is uncertain, reconcile actual state and side effects before any retry.
